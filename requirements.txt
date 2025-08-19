@@ -1,0 +1,7 @@
+pytesseract
+tesseract-ocr
+torchvision
+ultralytics
+Pillow
+opencv-python
+transformers
