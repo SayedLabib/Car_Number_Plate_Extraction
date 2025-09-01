@@ -14,3 +14,4 @@ python-multipart
 protobuf
 sentencepiece
 tiktoken
+nltk
